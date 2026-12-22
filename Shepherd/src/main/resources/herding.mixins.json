@@ -1,0 +1,2 @@
+{ "required": true, "package": "id.neko.herding.mixin", "compatibilityLevel": "JAVA_25",
+  "mixins": ["TamableAnimalMixin"], "injectors": { "defaultRequire": 1 } }

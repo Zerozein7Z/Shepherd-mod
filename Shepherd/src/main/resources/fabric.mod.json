@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "herding",
+  "version": "${version}",
+  "name": "Anjing Gembala",
+  "description": "Anjing menggembala domba yang bergerombol.",
+  "environment": "*",
+  "entrypoints": { "main": ["id.neko.herding.HerdingMod"] },
+  "mixins": ["herding.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4.1", "java": ">=25", "fabric-api": "*" }
+}
